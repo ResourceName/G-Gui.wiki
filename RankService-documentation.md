@@ -19,6 +19,12 @@ Initializes the player into the RankService with a player object.
 
 _**This should NOT BE CALLED**_ unless GGuiRuntime is disabled, or you want to reregister it again.
 
+### ```RankModule.InitializeAllPlayers()```
+
+Initializes all players in the game.
+
+_**This should NOT BE CALLED**_ unless GGuiRuntime is disabled, or you want to reregister it again.
+
 ### ```RankModule.GetUserRank(playername)```
 
 Returns the player's current rank as a number.
