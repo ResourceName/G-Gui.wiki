@@ -7,7 +7,12 @@ G-Gui is an admin system for the game Roblox that allows easy access to commands
 
 # **Highlighted resources**
 
+Loader documentation here
+
 https://github.com/ResourceName/G-Gui/wiki/CommandService-documentation
+
 https://github.com/ResourceName/G-Gui/wiki/Extensions
+
 https://github.com/ResourceName/G-Gui/wiki/MessageService-documentation
+
 https://github.com/ResourceName/G-Gui/wiki/StorageService-documentation
