@@ -11,12 +11,12 @@ It also handles the prefix, and executing remote commands.
 
 # Functions
 
-```CommandService.IntiailizePlayer(player)```
+## ```CommandService.IntiailizePlayer(player)```
 
 Initializes the player to be able to listen for commands, execute the commands and creates the GGuiProfile [a folder that hosts some user settings]
 
 
-```CommandService.InitializeAllPlayers()```
+## ```CommandService.InitializeAllPlayers()```
 Initializes all players in the game.
 
 _**This should NOT BE CALLED**_ unless GGuiRuntime is disabled, or you want to reregister it again.
