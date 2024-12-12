@@ -257,7 +257,7 @@ Self explanatory. Set it to your ExID.
 
 ### ExMetaDataVer
 
-_**DO NOT CHANGE THIS! **_ It is what G-Gui uses to determine how to run your extension and bring up compatibility warnings. If you set it to a higher or lower version it may break your extension!
+_**DO NOT CHANGE THIS!**_ It is what G-Gui uses to determine how to run your extension and bring up compatibility warnings. If you set it to a higher or lower version it may break your extension!
 
 
 ## Creating your extension
@@ -267,8 +267,7 @@ If you don't know what something is, take a look at the above document.
 
 ### Wait, but I want to put a Client Command!
 
-Bud, they don't exist in G-Gui
-Maybe just make it so that when a new plyer joins or for every player in the server, copy a LocalScript over that contains your local function. 
+Sorry mate, they don't exist in G-Gui. Maybe just make it so that when a new plyer joins or for every player in the server, copy a LocalScript over that contains your local function. 
 
 ### Key notes
 
