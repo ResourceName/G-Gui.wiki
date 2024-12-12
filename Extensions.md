@@ -59,6 +59,8 @@ Feel free to add anything you want into this function.
 
 This is a MAJOR component.
 
+Instructions have also been provided on ExtensionCommands itself too, but this is easier to follow.
+
 This specifies all the commands that your extension will have.
 If you don't want any commands, put this in it:
 
@@ -71,19 +73,19 @@ return cmds
 By default, this will be the only command:
 ```
 ExampleCommand = {
-		RankLevel = 1,
-		Description = "Command description",
-		Creator = "Insert creator name here",
-		OtherPeople = 2,
-		ParseTargetAsInfo = false,
-		ShowOnList = true,
-		ExName = "ExampleCmdUsagehere",
-		ExID = "0",
-		Alias = {"InsertAlternateCommandNames"},
-		Function = function(player, target, info)
-			print("Command activated!")
-		end
-	}
+	RankLevel = 1,
+	Description = "Command description",
+	Creator = "Insert creator name here",
+	OtherPeople = 2,
+	ParseTargetAsInfo = false,
+	ShowOnList = true,
+	ExName = "ExampleCmdUsagehere",
+	ExID = "0",
+	Alias = {"InsertAlternateCommandNames"},
+	Function = function(player, target, info)
+		print("Command activated!")
+	end
+}
 ```
 
 ### All components
@@ -96,4 +98,118 @@ This is the general name of the command, and the housing of all of the command d
 
 The rank required to execute the command [numerically]. Will be affected by ranks in the loader settings Rank folder
 
-#### 
+#### Description
+
+Self explanatory. It's the command description.
+
+#### OtherPeople
+
+This one is rather confusing.
+"OtherPeople" is a value which is similar to RankLevel, but if the user is attempting to run the command on someone else and it doesn't meet the OtherPeople value, it will reject the request.
+
+#### ParseTargetAsInfo
+
+If enabled, ```target``` will become an info string. Specifically, the word right after the command name like ```'ExampleCommand goober``` where it'd be goober. Can be combined with info to provide full fledged strings like ```'ExampleCommand The Cat``` would be "The Cat"
+
+#### ShowOnList
+
+Determines if the command shows on the CommandList in ```'cmds```.
+
+#### ExName
+
+How your command name will show on the command list. For example...
+
+```ExName = "ExampleCommand [player] [egg]"```
+
+#### ExID
+
+This is mandatory. Match it with your ExID.
+
+#### Alias
+
+Other names you can do to execute the command.
+Like, ExampleCommand2
+
+#### ```Function = function(player, target, info)```
+
+How the function will be executed.
+If you don't need an additional information string, use info. Else,```player``` and ```target``` are mandatory.
+
+Anything inside that function is what will happen when the command is executed.
+
+### Adding commands
+
+To add more commands, modify the ```}``` at the end of the command to ```},``` and copy-paste your command down.
+
+**_*The last command MUST end with } because it's a table.*_**
+
+For example..
+
+```
+ExampleCommand1 = {
+	RankLevel = 1,
+	Description = "Command description 1",
+	Creator = "Insert creator name here 1",
+	OtherPeople = 2,
+	ParseTargetAsInfo = false,
+		ShowOnList = true,
+	ExName = "ExampleCommand1",
+	ExID = "12931203",
+	Alias = {"ExampleCommand1"},
+	Function = function(player, target, info)
+		print("Command 1 activated!")
+	end
+},
+ExampleCommand2 = {
+	RankLevel = 1,
+	Description = "Command description 2",
+	Creator = "Insert creator name here 2",
+	OtherPeople = 2,
+	ParseTargetAsInfo = false,
+		ShowOnList = true,
+	ExName = "ExampleCommand2",
+	ExID = "12931203",
+	Alias = {"ExampleCommand2"},
+	Function = function(player, target, info)
+		print("Command 2 activated!")
+	end
+},
+ExampleCommand3 = {
+	RankLevel = 1,
+	Description = "Command description 3",
+	Creator = "Insert creator name here 3",
+	OtherPeople = 2,
+	ParseTargetAsInfo = false,
+		ShowOnList = true,
+	ExName = "ExampleCommand3",
+	ExID = "12931203",
+	Alias = {"ExampleCommand3"},
+	Function = function(player, target, info)
+		print("Command 3 activated!")
+	end
+}
+```
+
+## ExtensionMetadata
+
+This is ANOTHER major component, and is required for your extension to function.
+
+Here's the default contents:
+
+```
+local metadata = {}
+
+metadata.Info = {
+	ExVersion = "1",
+	ExDescription = "Extension Description",
+	ExCreator = "Extension Creator",
+	ExName = "Example Extension",
+	ExIcon = "107151070496570",
+	ExShowOnExtensionList = true,
+	ExDesignedForVersion =  0,
+	ExID = 0,
+	ExMetaDataVer = 1
+}
+
+return metadata
+```
