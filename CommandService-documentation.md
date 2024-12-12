@@ -9,6 +9,11 @@ It is located in game.ServerScriptService.GGuiRuntime.CommandService
 
 It also handles the prefix, and executing remote commands.
 
+## CmdList
+
+The CmdList is located in game.ServerScriptService.GGuiRuntime.Commands.CmdList.
+
+It is the default table for all commands built into G-Gui. Extension commands are also parented to CmdList.
 # Functions
 
 ## ```CommandService.IntiailizePlayer(player)```
