@@ -35,4 +35,4 @@ Returns the name of the rank, specified on the rank number.
 
 ### ```RankModule.GetHighestRank()```
 
-Returns the highest rank in the settings, e.g. Owner.
+Returns the highest rank in the settings numerically, e.g. Owner.
