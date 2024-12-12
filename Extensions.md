@@ -194,6 +194,9 @@ ExampleCommand3 = {
 
 This is ANOTHER major component, and is required for your extension to function.
 
+It is like a profile of your extension that G-Gui reads from and uses to process things like commands, design, and other things from your extension.
+It should be filled out.
+
 Here's the default contents:
 
 ```
@@ -213,3 +216,23 @@ metadata.Info = {
 
 return metadata
 ```
+
+Let's cover all of the data.
+
+### ExVersion
+
+The version of the extension, like 1.0.0. This should be a string.
+
+### ExDescription
+
+The description of what your extension does. Make it short or long, I don't care. Like..
+
+```ExDescription = "Automatically shows this GUI when a user joins"
+
+### ExCreator
+
+The creator of the extension. You should put your community name, group name, or company name here!
+
+### ExName
+
+VERY IMPORTANT! This is the name of your extension. Put it to whatever you want.
