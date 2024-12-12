@@ -3,6 +3,7 @@
 The RankService is what automatically registers the person and creates their user rank for other resources to view.
 
 It is situated in game.ServerScriptService.GGuiRuntime.RankService
+
 ![image](https://github.com/user-attachments/assets/7e24660e-3725-4281-acdf-9e7ac4a2ebbf)
 
 
