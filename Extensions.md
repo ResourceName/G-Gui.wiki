@@ -227,7 +227,7 @@ The version of the extension, like 1.0.0. This should be a string.
 
 The description of what your extension does. Make it short or long, I don't care. Like..
 
-```ExDescription = "Automatically shows this GUI when a user joins"
+```ExDescription = "Automatically shows this GUI when a user joins"```
 
 ### ExCreator
 
