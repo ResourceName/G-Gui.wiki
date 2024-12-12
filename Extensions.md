@@ -236,3 +236,59 @@ The creator of the extension. You should put your community name, group name, or
 ### ExName
 
 VERY IMPORTANT! This is the name of your extension. Put it to whatever you want.
+
+### ExIcon
+
+This is the icon of your extension. To set an icon, take the ID off of a ```rbxassetid://``` URL and paste it in. Like, for example if you had ```rbxassetid://91294312094``` you would set it to ```91294312094```.
+
+### ExShowOnExtensionList
+
+This toggles if the extension will show on the extension list. It's useful if you're adding your own commands and don't want it to be shown to the player that it's an extension.
+
+### ExDesignedForVersion
+
+This should be set to the G-Gui version, but you remove all dots.
+
+For example, if your version was ```0.2.0 Release Preview``` you'd put ```20```, or if it was ```1.0.2``` you'd put ```102```.
+
+### ExID
+
+Self explanatory. Set it to your ExID.
+
+### ExMetaDataVer
+
+_**DO NOT CHANGE THIS! **_ It is what G-Gui uses to determine how to run your extension and bring up compatibility warnings. If you set it to a higher or lower version it may break your extension!
+
+
+## Creating your extension
+
+Fill out the files with all of the things that have been provided.
+If you don't know what something is, take a look at the above document.
+
+### Wait, but I want to put a Client Command!
+
+Bud, they don't exist in G-Gui
+Maybe just make it so that when a new plyer joins or for every player in the server, copy a LocalScript over that contains your local function. 
+
+### Key notes
+
+#### Making it Marketplace
+To make it marketplace, you should fill out your extension metadata and set it to be visible and active, and that it shows on the list. Put a custom icon and all of that, then when your extension is done, publish it to the Creator Marketplace and say it's done.
+
+#### Making it public
+
+Fill out your information and all of that, you don't really need to make it visible on the list.
+
+#### Making it private
+
+Hide everything.
+
+### How do I implement functionality restricted to G-Gui? Like those custom messages and the RankSevice and CommandService and all of that?
+
+View the rest of the documentation that highlights the service you need!
+
+### What happens if I have the same ExID as another person?
+
+It will break both of your extensions.
+
+Don't.
