@@ -70,6 +70,8 @@ The settings folder houses the server settings the owner has picked. The setting
 
 `InStudio` - BoolValue - Deprecated in build 0.0.5 Alpha, this was originally to indicate if the user was in studio. Now does not exist and function.
 
+`PrintCertainLogs` - BoolValue - If enabled, prints logs into the console.
+
 `AAA - Having trouble?` - StringValue - Does not function, but redirects people to the documentation. Feel free to remove it
 
 `Version` - StringValue - The G-Gui version reported. **_SHOULD REALLY ONLY BE USED IN THE GGUIRUNTIME COMMANDS_**, but if you really want to, go ahead.
