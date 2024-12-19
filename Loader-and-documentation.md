@@ -62,6 +62,8 @@ The settings folder houses the server settings the owner has picked. The setting
 
 `DebugPermissions` - BoolValue - If set to true, it forces for debug permissions to be enabled by default. Else, disabled by default. This is forced.
 
+`PrintCertainLogs` - BoolValue - If enabled, prints logs into the console.
+
 `BackupOnStart` - BoolValue - If set to true, forces the map to be backed up on start. Else, forces the map to NOT be backed up on start.
 
 `ServerLock` - NumberValue - Locks the server to the specified numerical rank. **_SHOULD REALLY ONLY BE USED IN THE GGUIRUNTIME COMMANDS_**, but if you really want to, go ahead.
@@ -69,8 +71,6 @@ The settings folder houses the server settings the owner has picked. The setting
 `Prefix` - StringValue - The current default prefix `CommandService` uses, and the prefix that is set when a new player joins without registered data
 
 `InStudio` - BoolValue - Deprecated in build 0.0.5 Alpha, this was originally to indicate if the user was in studio. Now does not exist and function.
-
-`PrintCertainLogs` - BoolValue - If enabled, prints logs into the console.
 
 `AAA - Having trouble?` - StringValue - Does not function, but redirects people to the documentation. Feel free to remove it
 
