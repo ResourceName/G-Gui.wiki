@@ -62,7 +62,7 @@ The settings folder houses the server settings the owner has picked. The setting
 
 `DebugPermissions` - BoolValue - If set to true, it forces for debug permissions to be enabled by default. Else, disabled by default. This is forced.
 
-`PrintCertainLogs` - BoolValue - If enabled, prints logs into the console.
+`PrintLogs` - BoolValue - If enabled, prints logs into the console.
 
 `BackupOnStart` - BoolValue - If set to true, forces the map to be backed up on start. Else, forces the map to NOT be backed up on start.
 
