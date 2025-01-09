@@ -16,7 +16,7 @@ The CmdList is located in game.ServerScriptService.GGuiRuntime.Commands.CmdList.
 It is the default table for all commands built into G-Gui. Extension commands are also parented to CmdList.
 # Functions
 
-## ```CommandService.IntiailizePlayer(player)```
+## ```CommandService.IntializePlayer(player)```
 
 Initializes the player to be able to listen for commands, execute the commands and creates the GGuiProfile [a folder that hosts some user settings]
 
